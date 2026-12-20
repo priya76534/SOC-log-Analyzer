@@ -1,0 +1,14 @@
+Dec 19 08:12:01 web-srv sshd[1021]: Failed password for invalid user admin from 185.220.101.4 port 44122 ssh2
+Dec 19 08:12:03 web-srv sshd[1021]: Failed password for invalid user root from 185.220.101.4 port 44125 ssh2
+Dec 19 08:12:05 web-srv sshd[1021]: Failed password for invalid user ubuntu from 185.220.101.4 port 44129 ssh2
+Dec 19 08:12:07 web-srv sshd[1021]: Failed password for invalid user test from 185.220.101.4 port 44131 ssh2
+Dec 19 08:12:09 web-srv sshd[1021]: Failed password for root from 185.220.101.4 port 44135 ssh2
+Dec 19 08:12:11 web-srv sshd[1021]: Failed password for root from 185.220.101.4 port 44140 ssh2
+Dec 19 08:15:22 web-srv sshd[1045]: Accepted password for deploy from 10.0.0.15 port 51200 ssh2
+Dec 19 08:18:10 web-srv sshd[1088]: Failed password for invalid user oracle from 45.155.205.233 port 33210 ssh2
+Dec 19 08:18:12 web-srv sshd[1088]: Failed password for invalid user postgres from 45.155.205.233 port 33212 ssh2
+Dec 19 08:18:14 web-srv sshd[1088]: Failed password for invalid user git from 45.155.205.233 port 33215 ssh2
+Dec 19 08:18:16 web-srv sshd[1088]: Failed password for root from 45.155.205.233 port 33219 ssh2
+Dec 19 08:18:18 web-srv sshd[1088]: Failed password for root from 45.155.205.233 port 33221 ssh2
+192.168.1.50 - - [19/Dec/2026:08:20:01 +0000] "GET /login.php?user=admin' OR '1'='1 HTTP/1.1" 200 512 "-" "sqlmap/1.7"
+192.168.1.50 - - [19/Dec/2026:08:20:05 +0000] "GET /search?q=<script>alert(1)</script> HTTP/1.1" 200 410 "-" "Mozilla/5.0"
